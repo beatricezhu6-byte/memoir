@@ -10,6 +10,8 @@
 
 **口述人生故事，AI 整理成书。**
 
+> **English:** An AI memoir assistant for the elderly — speak or type life stories, and it polishes, organizes and exports them into a printable keepsake book. Runs locally; your memories never leave your computer.
+
 </div>
 
 ---
